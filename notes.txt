@@ -1,0 +1,3 @@
+# notes.txt
+v0.1 - Initial calculator setup
+v0.2 - Add subtract function
